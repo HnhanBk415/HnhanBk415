@@ -4,18 +4,22 @@
 <img src="./assets/matrix-divider.svg" width="100%" alt="" />
 
 ## ABOUT ME
+
 > Learn deeply, build thoughtfully, and improve one step at a time.
 
-I'm a **Computer Science** student at **Ho Chi Minh City University of Technology - Vietnam National University Ho Chi Minh City**.
+I'm a student at **Ho Chi Minh City University of Technology - Vietnam National University Ho Chi Minh City (HCMUT)**.
 
-I'm passionate about **AI Engineering** and **Software Engineering**, with a particular interest in Natural Language Processing, Large Language Models, RAG, and AI Agents.
+I'm interested in **AI Engineering** and **Software Engineering**, particularly in **Natural Language Processing, Large Language Models, RAG, and Agentic AI**.
 
-I enjoy building **AI-powered software applications**, focusing on integrating intelligent models into practical, end-to-end systems that solve real-world problems.
+I enjoy exploring and building **AI-driven software projects**, from researching and experimenting with AI/ML techniques to integrating them into backend systems to develop practical applications that address real-world problems.
+
+In my learning and project development, I strive to follow **software engineering principles and collaborative workflows**, including Git/GitHub practices, version control, code reviews, and structured project management. I also apply task tracking and team coordination practices using **Jira** when working on group projects.
+
+I'm continuously learning, improving my technical skills, and gaining hands-on experience through academic and personal projects.
 
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
-
 
 ## TECHNICAL STACK
 
@@ -28,7 +32,7 @@ I enjoy building **AI-powered software applications**, focusing on integrating i
     </td>
   </tr>
   <tr>
-    <td width="20%" valign="middle"><strong>FRAMEWORK</strong></td>
+    <td width="20%" valign="middle"><strong>FRAMEWORKS</strong></td>
     <td width="80%" valign="middle">
       <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/NestJS-000000?style=flat-square&logo=nestjs&logoColor=white" />
@@ -37,7 +41,7 @@ I enjoy building **AI-powered software applications**, focusing on integrating i
   <tr>
     <td width="20%" valign="middle"><strong>DATABASE</strong></td>
     <td width="80%" valign="middle">
-      <img src="https://img.shields.io/badge/SQL-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=white" />
     </td>
@@ -48,23 +52,18 @@ I enjoy building **AI-powered software applications**, focusing on integrating i
       <img src="https://img.shields.io/badge/REST_API-000000?style=flat-square" />
       <img src="https://img.shields.io/badge/Socket.IO-000000?style=flat-square&logo=socketdotio&logoColor=white" />
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" valign="middle"><strong>TOOLS</strong></td>
-    <td width="80%" valign="middle">
-      <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/CI%2FCD-000000?style=flat-square&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/RQ_(Redis_Queue)-000000?style=flat-square&logo=redis&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="20%" valign="middle"><strong>AI / ML</strong></td>
     <td width="80%" valign="middle">
       <img src="https://img.shields.io/badge/Machine_Learning-000000?style=flat-square" />
-      <img src="https://img.shields.io/badge/Hugging_Face-000000?style=flat-square&logo=huggingface&logoColor=white" />
+      <img src="https://img.shields.io/badge/NLP-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white" />
       <img src="https://img.shields.io/badge/RAG-000000?style=flat-square" />
-      <img src="https://img.shields.io/badge/Agentic_AI-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/Agentic_Workflow-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI_Agents-000000?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -73,6 +72,22 @@ I enjoy building **AI-powered software applications**, focusing on integrating i
       <img src="https://img.shields.io/badge/CLIP-000000?style=flat-square" />
       <img src="https://img.shields.io/badge/GPT--2-000000?style=flat-square&logo=openai&logoColor=white" />
       <img src="https://img.shields.io/badge/Gemini_API-000000?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+  </tr>
+<tr>
+  <td width="20%" valign="middle"><strong>TESTING</strong></td>
+  <td width="80%" valign="middle">
+    <img src="https://img.shields.io/badge/Unit_Testing-000000?style=flat-square" />
+    <img src="https://img.shields.io/badge/Pytest-000000?style=flat-square&logo=pytest&logoColor=white" />
+  </td>
+</tr>
+  <tr>
+    <td width="20%" valign="middle"><strong>TOOLS</strong></td>
+    <td width="80%" valign="middle">
+      <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/CI%2FCD-000000?style=flat-square&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/Jira-000000?style=flat-square&logo=jira&logoColor=white" />
     </td>
   </tr>
 </table>
