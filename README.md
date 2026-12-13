@@ -111,19 +111,9 @@ I'm continuously learning, improving my technical skills, and gaining hands-on e
 </div>
 
 ## GITHUB ACTIVITY
-<table width="100%">
-  <tr>
-    <td width="50%" valign="middle" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=HnhanBk415&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=8b949e&ring_color=ffffff" width="100%" alt="Nguyễn Hoàng Nhân's GitHub Stats" />
-    </td>
-    <td width="50%" valign="middle" align="center">
-      <img src="https://streak-stats.demolab.com?user=HnhanBk415&mode=daily&hide_border=true&background=00000000&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=8b949e" width="100%" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HnhanBk415&layout=compact&langs_count=6&card_width=467&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9" width="467" alt="Most Used Languages" />
+  <img src="./assets/github-activity.svg" width="100%" alt="Nguyễn Hoàng Nhân's GitHub Activity" />
 </div>
 
 <img src="./assets/matrix-divider.svg" width="100%" alt="" />
