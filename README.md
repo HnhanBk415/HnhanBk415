@@ -5,14 +5,11 @@
 
 ## EDUCATION
 
-<p>
+<div align="center">
   <a href="https://hcmut.edu.vn/">
-    <img align="left" src="./assets/hcmut-logo.png" width="66" alt="HCMUT Logo" />
+    <img src="./assets/education-card.svg" width="100%" alt="Ho Chi Minh City University of Technology (HCMUT) - Computer Science" />
   </a>
-  <strong>Ho Chi Minh City University of Technology</strong><br />
-  Vietnam National University Ho Chi Minh City
-</p>
-<br clear="both" />
+</div>
 
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
@@ -117,7 +114,7 @@ I'm continuously learning, improving my technical skills, and gaining hands-on e
 <table width="100%">
   <tr>
     <td width="50%" valign="middle" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=HnhanBk415&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=8b949e&ring_color=ffffff" width="100%" alt="Nguyễn Hoàng Nhân's GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=HnhanBk415&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=8b949e&ring_color=ffffff" width="100%" alt="Nguyễn Hoàng Nhân's GitHub Stats" />
     </td>
     <td width="50%" valign="middle" align="center">
       <img src="https://streak-stats.demolab.com?user=HnhanBk415&mode=daily&hide_border=true&background=00000000&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=8b949e" width="100%" alt="GitHub Streak" />
