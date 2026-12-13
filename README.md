@@ -3,11 +3,31 @@
 </div>
 <img src="./assets/matrix-divider.svg" width="100%" alt="" />
 
+## EDUCATION
+
+<table width="100%">
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://hcmut.edu.vn/">
+        <img src="./assets/hcmut-logo.png" width="76" alt="HCMUT Logo" />
+      </a>
+    </td>
+    <td width="80%" valign="middle">
+      <strong>Ho Chi Minh City University of Technology</strong><br />
+      Vietnam National University Ho Chi Minh City<br />
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/section-divider.svg" width="100%" alt="" />
+</div>
+
 ## ABOUT ME
 
 > Learn deeply, build thoughtfully, and improve one step at a time.
 
-I'm a student at **Ho Chi Minh City University of Technology - Vietnam National University Ho Chi Minh City (HCMUT)**.
+I'm a **third-year Computer Science student** at **Ho Chi Minh City University of Technology - Vietnam National University Ho Chi Minh City (HCMUT)**.
 
 I'm interested in **AI Engineering** and **Software Engineering**, particularly in **Natural Language Processing, Large Language Models, RAG, and Agentic AI**.
 
@@ -97,3 +117,21 @@ I'm continuously learning, improving my technical skills, and gaining hands-on e
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
+
+## GITHUB ACTIVITY
+<table width="100%">
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=HnhanBk415&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=8b949e&ring_color=ffffff" width="100%" alt="Nguyễn Hoàng Nhân's GitHub Stats" />
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <img src="https://streak-stats.demolab.com?user=HnhanBk415&mode=daily&hide_border=true&background=00000000&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=8b949e" width="100%" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HnhanBk415&layout=compact&langs_count=6&card_width=467&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9" width="467" alt="Most Used Languages" />
+</div>
+
+<img src="./assets/matrix-divider.svg" width="100%" alt="" />
