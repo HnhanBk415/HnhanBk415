@@ -5,19 +5,14 @@
 
 ## EDUCATION
 
-<table width="100%">
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://hcmut.edu.vn/">
-        <img src="./assets/hcmut-logo.png" width="76" alt="HCMUT Logo" />
-      </a>
-    </td>
-    <td width="80%" valign="middle">
-      <strong>Ho Chi Minh City University of Technology</strong><br />
-      Vietnam National University Ho Chi Minh City<br />
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://hcmut.edu.vn/">
+    <img align="left" src="./assets/hcmut-logo.png" width="66" alt="HCMUT Logo" />
+  </a>
+  <strong>Ho Chi Minh City University of Technology</strong><br />
+  Vietnam National University Ho Chi Minh City
+</p>
+<br clear="both" />
 
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
