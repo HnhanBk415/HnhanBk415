@@ -147,14 +147,14 @@
       <circle cx="748" cy="136" r="35" fill="none" stroke="#ffffff" stroke-width="4"
               stroke-linecap="round"
               stroke-dasharray="219.91"
-              stroke-dashoffset="180.33"
+              stroke-dashoffset="219.91"
               transform="rotate(-90 748 136)" />
     </g>
     <!-- Minimal white flame emblem at top of ring -->
     <path class="dot-pulse" d="M 748 93.5 C 748 93.5 752.6 97.6 752.6 101.2 C 752.6 103.9 750.5 106 748 106 C 745.5 106 743.4 103.9 743.4 101.2 C 743.4 99.6 744.2 98.1 745.2 96.9 C 745.2 98.3 746.1 99.1 746.9 99.1 C 746.3 97.1 747 94.9 748 93.5 Z" fill="#ffffff" />
-    <text x="748" y="146" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="#ffffff">1</text>
+    <text x="748" y="146" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="#ffffff">0</text>
     <text x="748" y="194" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="1.6">CURRENT STREAK</text>
-    <text x="748" y="212" text-anchor="middle" class="sans" font-size="11" fill="#8b949e">Dec 16</text>
+    <text x="748" y="212" text-anchor="middle" class="sans" font-size="11" fill="#8b949e">No active streak</text>
   </g>
 
   <line x1="820" y1="98" x2="820" y2="214" stroke="url(#v-rule)" stroke-width="1" />
